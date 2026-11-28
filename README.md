@@ -1,6 +1,8 @@
 # Confidence and Stability of Global and Pairwise Scores in NLP Evaluation
 
-**Georgii Levtsov and Dmitry Ustalov** · ACL 2025 Student Research Workshop · Vienna, Austria · pp. 40–52. [Paper](https://aclanthology.org/2025.acl-srw.3/) · [BibTeX](https://aclanthology.org/2025.acl-srw.3.bib)
+**Georgii Levtsov and Dmitry Ustalov** · ACL 2025 Student Research Workshop · Vienna, Austria · pp. 40–52.
+
+[Paper](https://aclanthology.org/2025.acl-srw.3/) · [BibTeX](https://aclanthology.org/2025.acl-srw.3.bib) · [Poster (PDF)](materials/poster.pdf) · [Slides (PPTX)](materials/slides.pptx)
 
 This repository contains the model predictions, experimental code and results accompanying the paper. We compare rankings based on global metrics with Bradley–Terry rankings derived from pairwise comparisons. The experiments use toxicity classification (Jigsaw), sentiment classification (SST-5) and counterfactual text generation (CEval).
 
