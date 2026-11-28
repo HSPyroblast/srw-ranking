@@ -1,0 +1,5 @@
+ ,Edit_distance,Bradley Terry,Word error rate,chrF
+Edit_distance,1.0,-0.7552,0.958,-0.7273
+Bradley Terry,-0.7552,1.0,-0.8042,0.9441
+Word error rate,0.958,-0.8042,1.0,-0.8252
+chrF,-0.7273,0.9441,-0.8252,1.0

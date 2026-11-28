@@ -1,0 +1,5 @@
+ ,Accuracy,ROC-AUC,Fmeasure,Bradley Terry
+Accuracy,1.0,0.9,0.7667,-0.2333
+ROC-AUC,0.9,1.0,0.8667,0.0333
+Fmeasure,0.7667,0.8667,1.0,0.2167
+Bradley Terry,-0.2333,0.0333,0.2167,1.0

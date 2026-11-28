@@ -1,0 +1,5 @@
+ ,Accuracy,Fmeasure,Bradley Terry,BT2
+Accuracy,1.0,0.8333,0.6905,0.9048
+Fmeasure,0.8333,1.0,0.9286,0.7143
+Bradley Terry,0.6905,0.9286,1.0,0.5476
+BT2,0.9048,0.7143,0.5476,1.0
