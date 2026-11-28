@@ -8,6 +8,12 @@ This repository contains the model predictions, experimental code and results ac
 
 With the advent of highly capable instruction-tuned neural language models, benchmarking in natural language processing (NLP) is increasingly shifting towards pairwise comparison leaderboards, such as LMSYS Arena, from traditional global pointwise scores (e.g., GLUE, BIG-bench, SWE-bench). This paper empirically investigates the strengths and weaknesses of both global scores and pairwise comparisons to aid decision-making in selecting appropriate model evaluation strategies. Through computational experiments on synthetic and real-world datasets using standard global metrics and the popular Bradley–Terry model for pairwise comparisons, we found that while global scores provide more reliable overall rankings, they can underestimate strong models with rare, significant errors or low confidence. Conversely, pairwise comparisons are particularly effective for identifying strong contenders among models with lower global scores, especially where quality metrics are hard to define (e.g., text generation), though they require more comparisons to converge if ties are frequent. Our code and data are available at <https://github.com/HSPyroblast/srw-ranking> under a permissive license.
 
+## Licensing
+
+The authors’ analysis and reproduction code is available under the [MIT License](LICENSE). The abstract (© 2025 Association for Computational Linguistics) and the authors’ tables, plots and synthetic example in `data/reproduction/` are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+For the input datasets and third-party predictions, see [Data sources and licenses](DATA_LICENSES.md).
+
 ## Reproducing the experiments
 
 From the repository root, run the following commands with Python 3.11.
